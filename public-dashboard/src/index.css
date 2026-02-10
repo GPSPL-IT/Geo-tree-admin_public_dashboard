@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-green: #15803d;
+  --color-secondary-brown: #78350f;
+  --color-accent-green: #4ade80;
+  --color-accent-blue: #38bdf8;
+  --font-sans: "Inter", "Outfit", "system-ui", "sans-serif";
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 font-sans;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-lg rounded-2xl;
+  }
+}
